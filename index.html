@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CASIO Cashback</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #705945;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+}
+
+.poster {
+    width: 262px;
+    min-height: 705px;
+    background: #0754ad;
+    color: white;
+    text-align: center;
+    padding: 13px 15px;
+    box-shadow: 0 4px 12px #333;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0 0 13px;
+}
+
+.program {
+    border: 1px dotted white;
+    border-radius: 13px;
+    padding: 12px 5px;
+    height: 78px;
+}
+
+.program h3 {
+    color: yellow;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.program p {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.offer {
+    font-size: 12px;
+    line-height: 19px;
+    font-weight: bold;
+    margin: 10px 0 22px;
+}
+
+.offer span {
+    color: yellow;
+}
+
+/* Calculator design */
+
+.calculator {
+    width: 91px;
+    height: 163px;
+    background: #202b37;
+    border: 4px solid #697987;
+    border-radius: 13px;
+    margin: auto;
+    padding: 7px;
+    box-shadow: 0 3px 6px #222;
+}
+
+.screen {
+    height: 33px;
+    background: #e2eddf;
+    color: #263a39;
+    font-size: 8px;
+    text-align: left;
+    padding: 5px;
+    margin-bottom: 7px;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.key {
+    height: 16px;
+    background: #748493;
+    border-radius: 50%;
+    color: white;
+    font-size: 6px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tagline {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 22px 0 16px;
+}
+
+/* Cashback box */
+
+.cashback {
+    background: #f3fff0;
+    color: #111;
+    height: 235px;
+    border-radius: 4px;
+    padding: 25px 8px;
+    position: relative;
+}
+
+.cashback p {
+    font-size: 12px;
+    margin: 0 0 16px;
+}
+
+.badge {
+    display: inline-block;
+    background: #0754ad;
+    color: white;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 9px;
+}
+
+.barcode {
+    width: 68px;
+    height: 68px;
+    margin: 13px auto 10px;
+    border: 3px solid #263d45;
+    background: repeating-linear-gradient(
+        to bottom,
+        #253d45 0px,
+        #253d45 2px,
+        white 2px,
+        white 5px
+    );
+}
+
+.worth {
+    font-size: 9px;
+    margin: 0;
+}
+
+.price {
+    font-size: 20px;
+    color: #0754ad;
+    font-weight: bold;
+    margin: 9px 0 3px;
+}
+
+.serial {
+    font-size: 8px;
+    color: #333;
+}
+
+.circle {
+    position: absolute;
+    width: 41px;
+    height: 41px;
+    background: radial-gradient(circle, #fff27a, #f5c900);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.left {
+    left: -15px;
+    bottom: 94px;
+}
+
+.right {
+    right: -15px;
+    bottom: 48px;
+}
+
+.footer {
+    font-size: 6px;
+    text-align: left;
+    margin-top: 10px;
+    line-height: 8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <h1>CASIO</h1>
+
+    <div class="program">
+        <h3>ClassWiz Payback</h3>
+        <p>Programme.</p>
+    </div>
+
+    <div class="offer">
+        Unlock Cashback with every<br>
+        <span>Casio fx-991CW Calculator*</span>
+    </div>
+
+    <div class="calculator">
+        <div class="screen">
+            CASIO<br>
+            ClassWiz
+        </div>
+
+        <div class="keys">
+            <div class="key">SHIFT</div>
+            <div class="key">OPTN</div>
+            <div class="key">MENU</div>
+            <div class="key">ON</div>
+
+            <div class="key">7</div>
+            <div class="key">8</div>
+            <div class="key">9</div>
+            <div class="key">DEL</div>
+
+            <div class="key">4</div>
+            <div class="key">5</div>
+            <div class="key">6</div>
+            <div class="key">+</div>
+
+            <div class="key">1</div>
+            <div class="key">2</div>
+            <div class="key">3</div>
+            <div class="key">-</div>
+
+            <div class="key">0</div>
+            <div class="key">.</div>
+            <div class="key">Ans</div>
+            <div class="key">EXE</div>
+        </div>
+    </div>
+
+    <div class="tagline">
+        Get rewarded for choosing smart.
+    </div>
+
+    <div class="cashback">
+
+        <p>Scan to Claim Your</p>
+
+        <span class="badge">CASHBACK</span>
+
+        <div class="barcode"></div>
+
+        <div class="worth">Worth up to</div>
+
+        <div class="price">₹1695</div>
+
+        <div class="serial">SN: CCP0000074379</div>
+
+    </div>
+
+    <div class="circle left"></div>
+    <div class="circle right"></div>
+
+    <div class="footer">
+        T&C applies<br>
+        *Product image shown for representation purpose only.<br>
+        Actual product may vary.
+    </div>
+
+</div>
+
+</body>
+</html>
